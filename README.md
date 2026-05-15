@@ -1,3 +1,6 @@
+> **Archived:** Development continues in the **LEARN-LANGUAGES** monorepo under `go/`.
+> A public successor repository may be published later as `halfluke/learn-languages`.
+
 # Learn Go TUI
 
 An interactive terminal-based Go learning platform with chapters, exercises, code validation, and progress tracking.
